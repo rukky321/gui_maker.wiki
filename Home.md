@@ -2,7 +2,10 @@
 
 Minecraft Datapack for JE v1.21.5
 
+## 目次
+
 - [GUI Maker](#gui-maker)
+  - [目次](#目次)
   - [何ができるの？](#何ができるの)
   - [導入方法](#導入方法)
   - [使い方](#使い方)
